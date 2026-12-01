@@ -1,0 +1,64 @@
+body{
+    margin: 0;
+    padding: 0;
+
+}
+nav{
+    gap: 15px;
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(0, 139, 44);
+    padding: 30px;
+    
+
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+.formheader{
+    text-align: center;
+    background-color: rgb(5, 77, 71);
+    padding: 15px;
+    color: white;
+}
+.formcontent{
+    width: 750px;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px black;
+    overflow: hidden;
+    
+}
+.ip {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.ip label:first-child {
+    width: 140px;
+    flex-shrink: 0s;
+}
+
+.ip input {
+    width: 300px;
+    padding: 7px;
+    border: 1px solid black;
+    border-radius: 5px;
+    
+}
+
+.ip select {
+    width: 316px;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    
+}
+
+form {
+    padding: 25px;
+}
